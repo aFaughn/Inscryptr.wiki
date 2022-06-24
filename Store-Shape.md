@@ -12,7 +12,7 @@
                },
                optionalOrderedList: []
            },
-       singleCard: { //optional
+       singleCard: {
                cardData,
                user: {userData of whoever uploaded card},
                comments: {
@@ -21,5 +21,5 @@
                },
                optionalOrderedList: []
            },
-       allCards: [array of cards for a specific album, or all cards currently made]
+       allCards: [array of cards for a specific tribe, or all cards currently made]
    }
